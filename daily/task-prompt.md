@@ -3,7 +3,7 @@
 实际生效的是 `~/.claude/scheduled-tasks/wallstreet-daily-report/SKILL.md`，改提示词后同步更新这里。
 
 - 任务：【每日】华尔街聚合日报（`wallstreet-daily-report`）
-- 时间：每天 08:31（cron `30 8 * * *`，本地时间；App 没开时下次打开补跑）
+- 时间：每晚 20:30（cron `30 20 * * *`，本地时间，实际约 20:31；App 没开时下次打开补跑）
 - 模式：Auto
 
 ```text
