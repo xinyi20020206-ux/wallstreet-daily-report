@@ -41,7 +41,7 @@ const D=window.__daily; `status=${D.status} ${D.done}/${D.total} err=${D.errors.
 - 同一天文件已存在时覆盖。
 
 ### 6. 更新总结汇总并提交到 Git
-`E:\Discord` 是私有仓库 `xinyi20020206-ux/wallstreet-daily-report` 的本地目录。用 Bash 工具执行（把 YYYY-MM-DD 换成当天日期）：
+`E:\Discord` 是公开仓库 `xinyi20020206-ux/wallstreet-daily-report` 的本地目录。用 Bash 工具执行（把 YYYY-MM-DD 换成当天日期）：
 ```bash
 cd /e/Discord
 node daily/build_summaries.js
